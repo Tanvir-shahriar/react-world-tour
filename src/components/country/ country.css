@@ -1,0 +1,12 @@
+.country{
+    border: 1px solid rgb(180, 221, 247);
+    margin: 20px;
+    padding: 20px;
+    border-radius: 10px;
+}
+.btn{
+    margin-left: 30px;
+}
+.visited{
+    background-color: greenyellow;
+}
